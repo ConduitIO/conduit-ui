@@ -42,7 +42,7 @@
     "eslint-plugin-react-hooks": "^5.1.0",
     "eslint-plugin-react-refresh": "^0.5.3",
     "globals": "^17.7.0",
-    "jsdom": "^25.0.1",
+    "jsdom": "^31.3.0",
     "openapi-typescript": "^7.4.4",
     "prettier": "^3.4.2",
     "swagger2openapi": "^7.0.8",
