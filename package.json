@@ -47,7 +47,7 @@
     "prettier": "^3.4.2",
     "swagger2openapi": "^7.0.8",
     "typescript": "^5.7.2",
-    "typescript-eslint": "^8.18.0",
+    "typescript-eslint": "^8.77.0",
     "vite": "^8.1.4",
     "vitest": "^4.1.10"
   }
